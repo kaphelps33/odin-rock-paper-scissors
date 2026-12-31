@@ -42,8 +42,15 @@ function playRound(humanChoice, computerChoice) {
 
 let humanScore = 0;
 let computerScore = 0;
+let roundCount = 1;
 
-// const humanSelection = getHumanChoice();
-// const computerSelection = getComputerChoice();
+while (roundCount <= 5) {
+  const humanSelection = getHumanChoice();
+  const computerSelection = getComputerChoice();
 
-// playRound(humanSelection, computerSelection);
+  playRound(humanSelection, computerSelection);
+  roundCount++;
+  continue;
+}
+
+console.log(`Final Score: Human ${humanScore} | Computer ${computerScore}`);
