@@ -10,3 +10,7 @@ function getComputerChoice() {
       return "scissors";
   }
 }
+
+function getHumanChoice() {
+  return prompt("Enter rock, paper, or scissors: ", "rock");
+}
