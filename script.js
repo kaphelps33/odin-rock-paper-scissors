@@ -40,17 +40,24 @@ function playRound(humanChoice, computerChoice) {
   }
 }
 
+let playerSelection = "";
+
+const rockButton = document.querySelector("#rock");
+const paperButton = document.querySelector("#paper");
+const scissorsButton = document.querySelector("#scissors");
+
+rockButton.addEventListener("click", (event) => {
+  playRound("rock", getComputerChoice());
+});
+
+paperButton.addEventListener("click", (event) => {
+  playRound("paper", getComputerChoice());
+});
+
+scissorsButton.addEventListener("click", (event) => {
+  playRound("scissors", getComputerChoice());
+});
+
 let humanScore = 0;
 let computerScore = 0;
 let roundCount = 1;
-
-while (roundCount <= 5) {
-  const humanSelection = getHumanChoice();
-  const computerSelection = getComputerChoice();
-
-  playRound(humanSelection, computerSelection);
-  roundCount++;
-  continue;
-}
-
-console.log(`Final Score: Human ${humanScore} | Computer ${computerScore}`);
